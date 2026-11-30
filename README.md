@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Swarnendu
 
-<!--
-**swarnendi/swarnendi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in **C++, systems programming, and software development**. I enjoy building things from scratch, understanding how they work, and keeping implementations simple.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[alloc](https://github.com/swarnendi/alloc)** — A custom-built C++ memory allocator focused on simplicity and user control.
+- **USACO Practice Archive** — A collection of my competitive programming solutions.
+- **Codeforces Practice Archive** — My archive of Codeforces solutions.
+
+## Technologies
+
+- C++
+- Linux
+- Git
+- CMake
+
+## Currently Learning
+
+- Memory management
+- Systems programming
+- Data structures and algorithms
+
+---
+
+*Building, experimenting, and learning one project at a time.*
