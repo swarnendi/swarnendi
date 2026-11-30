@@ -5,8 +5,8 @@ I'm interested in **C++, systems programming, and software development**. I enjo
 ## Projects
 
 - **[alloc](https://github.com/swarnendi/alloc)** — A custom-built C++ memory allocator focused on simplicity and user control.
-- **USACO Practice Archive** — A collection of my competitive programming solutions.
-- **Codeforces Practice Archive** — My archive of Codeforces solutions.
+- **[USACO Practice Archive](https://github.com/swarnendi/usaco-practice-archive)** — A collection of my competitive programming solutions.
+- **[Codeforces Practice Archive](https://github.com/swarnendi/cf-practice-archive)** — My archive of Codeforces solutions.
 
 ## Technologies
 
